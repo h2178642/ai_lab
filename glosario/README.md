@@ -109,6 +109,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Skill** — Directorio con un SKILL.md que contiene instrucciones o un flujo de trabajo que Claude carga cuando la tarea lo requiere.
 - **Slash command (comando con barra)** † — Atajo que la persona invoca escribiendo una barra y un nombre (/nombre) para lanzar un prompt o un flujo predefinido.
 - **Spec-driven development, SDD (desarrollo guiado por especificaciones)** † — Trabajar escribiendo primero una especificación (qué y por qué) que guía el plan y la implementación y contra la que se valida.
+- **Specification, spec (especificación)** — Documento que describe qué debe hacer un cambio o sistema y por qué, con requisitos y criterios de aceptación verificables, sin decir cómo implementarlo.
 - **Subagent (subagente)** — Asistente especializado con su propia ventana de contexto, instrucciones, herramientas y permisos, que devuelve un resumen al agente principal.
 - **System prompt (prompt de sistema)** — Instrucciones iniciales que fijan el comportamiento, el rol y las reglas del modelo antes de que empiece la conversación.
 
