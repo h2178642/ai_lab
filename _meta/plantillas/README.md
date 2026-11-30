@@ -6,7 +6,7 @@ Plantillas para escribir en el lab. No confundir con las [plantillas de IA](../.
 
 | Plantilla | Para crear | Dónde va |
 |---|---|---|
-| [resumen-curso.md](resumen-curso.md) | Resumen de un curso | `cursos/<curso>/00-resumen.md` |
+| [resumen-curso.md](resumen-curso.md) | Resumen de un curso | `cursos/<etapa>/<curso>.md` |
 | [experimento.md](experimento.md) | Experimento | `experimentos/NNN-<slug>/README.md` |
 | [ejemplo.md](ejemplo.md) | Ejemplo de un componente | `componentes/<componente>/ejemplos/<ejemplo>/README.md` |
 
