@@ -65,13 +65,9 @@ Suma de las duraciones del catálogo; el tiempo real depende de los ejercicios y
 Además de los cursos de las dos etapas, para preparar el examen:
 
 - [Model Context Protocol: Temas avanzados](preparacion-examen/model-context-protocol-advanced-topics.md): conviene mirar su aviso de vigencia respecto a la especificación de MCP.
-- Itinerario de preparación **Developer – Foundations**: cinco módulos y unas 13 h en total: *MSO Foundations*; *Production-Grade Prompting, Agents & Tool Use*; *Claude Code, MCP & Integration*; *Production Engineering, Evals & Security*; y *Accelerators & IP Contribution*.
+- [Itinerario de preparación Developer – Foundations](preparacion-examen/developer-foundations.md): cinco módulos y unas 13 h en total, en el portal de partners de Anthropic. La página devolvió un error 403 a la lectura automática, así que su contenido no está verificado.
 
-Los cursos de preparación y el examen están en el portal de partners de Anthropic, que no es público: no he podido verificar nada de esta sección. Los datos del examen son los que facilitó el usuario:
-
-- Se hace en Pearson VUE, en inglés, y dura 120 minutos.
-- Se aprueba con 720 puntos sobre 1.000.
-- La certificación vale 12 meses y se puede renovar.
+El formato del examen (Pearson VUE, 120 minutos, 720 sobre 1.000 y validez de 12 meses) está en la ficha del itinerario, tal como lo facilitó el usuario.
 
 ## Qué conviene saber
 

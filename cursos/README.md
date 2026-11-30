@@ -45,5 +45,6 @@ Notas sobre los cursos de formación de Anthropic (Claude Academy), una por curs
 | Curso | Perfiles | Estado |
 |---|---|---|
 | [Model Context Protocol: Temas avanzados](preparacion-examen/model-context-protocol-advanced-topics.md) | Desarrollo | esquema |
+| [Itinerario de preparación Developer – Foundations](preparacion-examen/developer-foundations.md) | Desarrollo | esquema (sin verificar) |
 
-El itinerario *Developer – Foundations* y el examen de certificación están en un portal de partners no público; se describen en la [ruta de aprendizaje](ruta-de-aprendizaje.md) sin verificar.
+La ficha del itinerario recoge lo que facilitó el usuario: su página devolvió un 403 a la lectura automática y no se pudo comprobar.

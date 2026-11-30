@@ -88,7 +88,7 @@ Verificado el 2026-11-30. Repositorio recién creado: estructura y READMEs míni
 
 | Tema | Estado | Dónde |
 |---|---|---|
-| Cursos de Claude Academy: 1 resumido y 16 en esquema (lecciones sin leer) | Pendiente de leer y resumir | `cursos/README.md` |
+| Cursos de Claude Academy: 1 resumido y 17 en esquema (lecciones sin leer; el itinerario Developer – Foundations, sin verificar) | Pendiente de leer y resumir | `cursos/README.md` |
 | Scripts (frescura, enlaces, glosario) | Sin escribir | `scripts/README.md` |
 | Escaneo de secretos antes de commitear | Sin configurar | `.gitignore` solo cubre nombres de fichero |
 | Skills propias del lab (`.claude/skills/`) | Sin crear | — |
