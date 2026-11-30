@@ -14,20 +14,13 @@ Cómo ha cambiado la forma de trabajar con modelos de lenguaje: desde conversar 
 
 Esta carpeta es una **narrativa cronológica**. Los conceptos que aparecen se definen en el [glosario](../glosario/README.md) y se desarrollan en [componentes/](../componentes/README.md); aquí solo se cuenta el recorrido y se enlaza.
 
-## Etapas (esquema a desarrollar)
+## Documentos
 
-Cada etapa tendrá su documento, con fechas, hitos y fuentes contrastadas; nada se escribe de memoria. El orden es el previsto, las etapas y sus límites se ajustarán al documentar.
+| Documento | Contenido |
+|---|---|
+| [Uso de IA para desarrolladores](uso-de-ia-para-desarrolladores.md) | Las nueve etapas, del autocompletado a la orquestación de agentes, con años estimados de inicio y fin, hitos y fuentes |
 
-| Etapa | Idea central | Documento |
-|---|---|---|
-| 1. Chat y prompts | Conversar con el modelo; el resultado depende de cómo se pide | _pendiente_ |
-| 2. Ingeniería de prompts | Técnicas para pedir mejor: ejemplos, estructura, formato de salida | _pendiente_ |
-| 3. Herramientas y datos | El modelo llama a funciones y consulta información externa | _pendiente_ |
-| 4. Agentes | El modelo itera con herramientas hacia un objetivo | _pendiente_ |
-| 5. Protocolos y extensibilidad | Estándares para conectar herramientas, y paquetes de conocimiento reutilizable | _pendiente_ |
-| 6. Harness | Instrucciones, permisos, hooks, skills y subagentes alrededor del modelo | _pendiente_ |
-
-La línea de tiempo se dibujará en Mermaid, en [diagramas/](../diagramas/README.md).
+Los hitos se contrastan con fuentes y lo que no se pudo confirmar queda declarado en cada documento.
 
 ## Tendencias
 
