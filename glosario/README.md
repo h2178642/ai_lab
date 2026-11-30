@@ -14,7 +14,7 @@ Documento único. Cada término tiene una definición de máximo dos líneas, co
 
 Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un nombre propio o es idéntico. Orden: alfabético por el nombre inglés, agrupado por letra inicial. † = traducción propuesta por este lab, no de uso establecido.
 
-**Ir a:** [A](#a) · [C](#c) · [F](#f) · [G](#g) · [H](#h) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [R](#r) · [S](#s) · [T](#t)
+**Ir a:** [A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v)
 
 ## A
 
@@ -22,14 +22,28 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Agent graph (grafo de agentes)** † — Flujo de trabajo modelado como nodos (pasos o agentes) y aristas (transiciones) que fijan cómo se orquestan.
 - **Agent loop (bucle del agente)** † — Ciclo que repite un agente (reunir contexto, actuar y verificar el resultado) hasta completar la tarea.
 - **Agent memory (memoria de agente)** † — Información que un agente conserva entre sesiones para no empezar de cero cada vez.
+- **Agent teams (equipos de agentes)** † — Varias sesiones de agente independientes que se coordinan entre sí; no son subagentes, que dependen de un agente principal.
 - **Agentic development (desarrollo agéntico)** † — Desarrollo de software en el que un agente lee código, ejecuta comandos y hace cambios, y la persona dirige y verifica.
 - **Artificial intelligence, AI (inteligencia artificial, IA)** — Campo que construye sistemas capaces de tareas que normalmente exigen inteligencia humana, como percibir, razonar o aprender.
 
+## B
+
+- **Benchmark** — Conjunto estándar de pruebas para comparar modelos de forma reproducible en una tarea o capacidad concreta.
+
 ## C
 
+- **Chain of thought (cadena de pensamiento)** — Técnica en la que el modelo razona paso a paso antes de responder, lo que suele mejorar los resultados en tareas complejas.
 - **Claude Code** — Herramienta de codificación agéntica de Anthropic que lee código, edita ficheros y ejecuta comandos desde la terminal, el IDE u otras interfaces.
 - **CLAUDE.md** — Fichero Markdown de instrucciones persistentes, escrito por la persona, que Claude Code carga al inicio de cada sesión.
+- **Compaction (compactación)** † — Resumir la conversación para liberar espacio en la ventana de contexto y poder seguir trabajando sin perder lo esencial.
 - **Computation graph (grafo de cómputo)** — Grafo dirigido de operaciones y variables que representa el cálculo de una red neuronal y permite entrenarla.
+- **Context engineering (ingeniería de contexto)** † — Disciplina de decidir qué información entra en el contexto del modelo y cuándo, para que tenga lo necesario sin saturarlo.
+- **Context window (ventana de contexto)** — Cantidad máxima de texto, medida en tokens, que un modelo puede considerar a la vez: instrucciones, conversación y resultados de herramientas.
+
+## E
+
+- **Embedding** — Representación numérica (un vector) de un texto u otro dato, en la que lo semánticamente parecido queda cerca.
+- **Evaluation, eval (evaluación)** — Prueba sistemática, con casos y criterios definidos, que mide si un prompt, un modelo o un agente cumple lo esperado.
 
 ## F
 
@@ -38,10 +52,22 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## G
 
 - **Graph (grafo)** — Estructura de nodos y aristas. En IA tiene tres usos distintos: grafo de conocimiento, de agentes y de cómputo.
+- **Grounding (anclaje)** † — Apoyar las respuestas de un modelo en información verificable, como documentos o datos aportados, para reducir las alucinaciones.
+- **Guardrails (barreras de seguridad)** † — Controles que limitan lo que un modelo o agente puede decir o hacer, antes, durante o después de generar la respuesta.
 
 ## H
 
 - **Hallucination (alucinación)** — Texto que un modelo genera con apariencia fiable pero factualmente incorrecto o incoherente con el contexto dado.
+- **Harness** — Conjunto de instrucciones, herramientas, permisos y entorno de ejecución que rodea a un modelo y lo convierte en un agente capaz de actuar.
+- **Hook** — Automatismo que el harness ejecuta en un punto concreto del ciclo de trabajo, por ejemplo antes o después de usar una herramienta.
+
+## I
+
+- **Inference (inferencia)** — Usar un modelo ya entrenado para generar una salida a partir de una entrada, sin modificar sus pesos.
+
+## J
+
+- **Jailbreak** — Prompt diseñado para saltarse las restricciones de seguridad de un modelo y obtener respuestas que normalmente rechazaría.
 
 ## K
 
@@ -50,27 +76,51 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## L
 
 - **Large language model, LLM (modelo de lenguaje grande)** — Modelo de lenguaje con muchísimos parámetros, entrenado con grandes cantidades de texto, que genera texto, responde y resume.
+- **Latency (latencia)** — Tiempo que pasa entre enviar una petición a un modelo y recibir la respuesta, o su primera parte.
 
 ## M
 
 - **Machine learning (aprendizaje automático)** — Rama de la IA en la que un sistema mejora en una tarea a partir de datos, en lugar de seguir reglas escritas a mano.
+- **Model Context Protocol, MCP (protocolo de contexto de modelo)** † — Protocolo abierto que estandariza cómo se conectan a un modelo herramientas y fuentes de datos externas mediante servidores.
 - **Model (modelo)** — Programa entrenado con datos que, dada una entrada, produce una salida; aquí, normalmente un modelo de lenguaje como Claude.
 
 ## N
 
 - **Neural network (red neuronal)** — Modelo de capas de unidades simples conectadas, cuyos pesos se ajustan con datos para aproximar una función.
+- **Neural processing unit, NPU (unidad de procesamiento neuronal)** — Chip especializado en ejecutar con eficiencia los cálculos de redes neuronales, habitual en portátiles y móviles; su capacidad se suele medir en TOPS.
+
+## P
+
+- **Permission (permiso)** — Regla que decide qué acciones puede hacer un agente sin preguntar, cuáles requieren confirmación y cuáles están prohibidas.
+- **Plugin** — Paquete que agrupa piezas reutilizables (como skills, subagentes, hooks o comandos) para instalarlas juntas en un harness.
+- **Pretraining (preentrenamiento)** — Fase inicial en la que un modelo aprende patrones del lenguaje a partir de enormes cantidades de texto, antes de cualquier ajuste posterior.
+- **Prompt** — Texto de entrada con el que se pide algo a un modelo: instrucciones, contexto, ejemplos y la pregunta o tarea.
+- **Prompt caching (caché de prompts)** — Reutilizar el procesamiento de la parte repetida de un prompt entre llamadas para reducir latencia y coste.
+- **Prompt injection (inyección de prompts)** — Ataque en el que un texto malicioso, en la entrada o en datos externos, intenta que el modelo ignore sus instrucciones y haga otra cosa.
 
 ## R
 
 - **README.md** — Fichero Markdown en la raíz de un repositorio o carpeta que explica qué contiene y cómo usarlo, dirigido a personas.
+- **Reinforcement learning, RL (aprendizaje por refuerzo)** — Entrenamiento en el que un sistema aprende a actuar por ensayo y error, guiado por una señal de recompensa.
 
 ## S
 
+- **Session (sesión)** — Conversación continua de trabajo con un agente, con su propio contexto, que empieza al iniciarlo y termina al cerrarlo o reiniciarlo.
 - **Skill** — Directorio con un SKILL.md que contiene instrucciones o un flujo de trabajo que Claude carga cuando la tarea lo requiere.
+- **Slash command (comando con barra)** † — Atajo que la persona invoca escribiendo una barra y un nombre (/nombre) para lanzar un prompt o un flujo predefinido.
 - **Spec-driven development, SDD (desarrollo guiado por especificaciones)** † — Trabajar escribiendo primero una especificación (qué y por qué) que guía el plan y la implementación y contra la que se valida.
 - **Subagent (subagente)** — Asistente especializado con su propia ventana de contexto, instrucciones, herramientas y permisos, que devuelve un resumen al agente principal.
+- **System prompt (prompt de sistema)** — Instrucciones iniciales que fijan el comportamiento, el rol y las reglas del modelo antes de que empiece la conversación.
 
 ## T
 
+- **Temperature (temperatura)** — Parámetro que regula la aleatoriedad de las respuestas: valores bajos las vuelven más predecibles y valores altos, más variadas.
+- **Tera operations per second, TOPS (billones de operaciones por segundo)** † — Medida de cuántos billones de operaciones por segundo puede ejecutar como máximo un chip de IA, normalmente con enteros de baja precisión; no equivale a rendimiento real.
 - **Test-driven development, TDD (desarrollo guiado por pruebas)** — Escribir primero una prueba que falla, luego el código mínimo que la pasa y después refactorizar.
 - **Token** — Unidad mínima de texto que procesa un modelo: una palabra, una subpalabra, un carácter o un byte.
+- **Tool (herramienta)** — Capacidad que un modelo puede invocar para actuar fuera del texto, como leer un fichero, ejecutar un comando o consultar un servicio.
+
+## V
+
+- **Vector database (base de datos vectorial)** — Base de datos que almacena embeddings y busca los más cercanos a una consulta, para recuperar información por significado.
+- **Vibe coding** — Programar describiendo en lenguaje natural lo que se quiere y aceptar el código generado sin revisarlo en detalle.
