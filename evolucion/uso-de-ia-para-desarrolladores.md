@@ -119,6 +119,38 @@ De un agente a varios coordinados, que trabajan en paralelo sobre partes distint
 - *Agent teams* en Claude Code, *research preview*, con Claude Opus 4.6: 5 feb 2026 ([fuente](https://www.anthropic.com/news/claude-opus-4-6)).
 - Cursor 3 con la *Agents Window* para ejecutar muchos agentes a la vez: 2 abr 2026 ([fuente](https://cursor.com/changelog/3-0), solo búsqueda).
 
+## Dos conceptos que atraviesan las etapas
+
+Son mecanismos, no épocas: aparecen en varias etapas y explican en qué se diferencian unas de otras.
+
+### Agentic loop (bucle del agente)
+
+Es el ciclo que repite un agente hasta terminar la tarea, y el mecanismo que define las etapas 4 a 7.
+
+- En *Building effective agents*, Anthropic describe un agente como un modelo que usa herramientas según el *feedback* del entorno, en un bucle. Necesita información real del entorno en cada paso (resultados de herramientas o de ejecutar código) para valorar su avance, admite condiciones de parada, como un número máximo de iteraciones, y puede pausarse para pedir revisión humana ([fuente](https://www.anthropic.com/research/building-effective-agents)).
+- Claude Code lo describe en tres fases que se solapan: reunir contexto, actuar y verificar ([fuente](https://code.claude.com/docs/en/how-claude-code-works.md)). El Agent SDK lo llama *agent loop* ([fuente](https://code.claude.com/docs/en/agent-sdk/agent-loop.md)).
+
+Lo que cambia entre etapas es **quién cierra el bucle y cuánto dura** (criterio de este lab):
+
+| Etapas | Quién cierra el bucle |
+|---|---|
+| 1-3 | La persona: el modelo sugiere y ella decide |
+| 4-5 | El agente, en turnos cortos dentro del editor |
+| 6 | El agente, en sesiones largas, con la persona interrumpiendo cuando quiere |
+| 7 | El agente, sin que la persona esté mirando |
+
+### Grafos
+
+Anthropic distingue dos tipos de sistemas agénticos: los *workflows*, donde el modelo y las herramientas se orquestan por rutas de código predefinidas, y los *agents*, donde el modelo decide su propio proceso. Describe cinco patrones de *workflow*: *prompt chaining*, *routing*, *parallelization* (con las variantes *sectioning* y *voting*), *orchestrator-workers* y *evaluator-optimizer* ([fuente](https://www.anthropic.com/research/building-effective-agents)).
+
+**El artículo no usa la palabra «grafo».** Leer esos patrones como grafos, con los pasos como nodos y las transiciones como aristas, es una lectura de este lab, que el glosario recoge como *Agent graph*, un término que no es oficial.
+
+- **Etapa 4:** nace la distinción entre un camino fijado por código (*workflow*) y un bucle abierto (*agent*).
+- **Etapa 9:** la orquestación recupera estructura, esta vez con agentes como nodos. Los patrones *orchestrator-workers* y los *agent teams* reparten el trabajo entre varios agentes; en el primero, además, el orquestador decide las subtareas en lugar de venir predefinidas.
+- **Bucle frente a grafo** (criterio de este lab): en el bucle decide el modelo en cada vuelta; en el grafo, la estructura la fija quien diseña el sistema. La orquestación de varios agentes combina ambas cosas.
+
+La propia página avisa de que buena parte del panorama de herramientas ha cambiado desde su publicación, en dic 2024: sirve para los conceptos, no como descripción de lo que hay hoy.
+
 ## Lectura transversal
 
 Criterio de este lab, no una fuente externa:
@@ -135,6 +167,7 @@ Criterio de este lab, no una fuente externa:
 - Las fuentes marcadas «solo búsqueda» se basan en el resultado de una búsqueda y no se abrió la página.
 - Los hitos de 2026 de GitHub, Codex y Cursor están por contrastar con una segunda fuente.
 - Los años de inicio y fin de cada etapa son estimaciones de este lab, no datos.
+- No se han contrastado fechas de *frameworks* de orquestación basados en grafos: la sección de grafos trata los conceptos, no hitos con año.
 
 ## Relacionado
 
