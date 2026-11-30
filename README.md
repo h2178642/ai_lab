@@ -12,7 +12,7 @@ Laboratorio de aprendizaje y documentación sobre inteligencia artificial, centr
 | [evolucion/](evolucion/) | Cómo ha cambiado el uso de IA, de los chats y prompts al harness actual, y las tendencias |
 | [cursos/](cursos/) | Resúmenes de los cursos de formación de Anthropic |
 | [estandares/](estandares/) | MCP, Agent Skills, OWASP LLM Top 10, NIST AI RMF, AI Act |
-| [claude-api/](claude-api/) · [claude-code/](claude-code/) · [agent-sdk/](agent-sdk/) | Los productos y su uso concreto |
+| [herramientas/](herramientas/) | Los productos y su uso concreto: Claude API, Claude Code y Agent SDK |
 | [componentes/](componentes/) | Agentes, subagentes, skills, hooks, comandos, MCP, memoria, permisos, plantillas y harness, cada uno con definiciones y ejemplos |
 | [glosario/](glosario/) | Documento único con los términos por letra inicial y su definición |
 | [experimentos/](experimentos/) | Pruebas con hipótesis, método y resultado |
@@ -25,7 +25,7 @@ Laboratorio de aprendizaje y documentación sobre inteligencia artificial, centr
 
 1. [fundamentos/](fundamentos/) y [evolucion/](evolucion/) para el panorama.
 2. [cursos/](cursos/) para la formación estructurada.
-3. [claude-api/](claude-api/) y [claude-code/](claude-code/) para la práctica con los productos.
+3. [herramientas/](herramientas/) para la práctica con los productos, empezando por [Claude API](herramientas/claude-api/README.md) y [Claude Code](herramientas/claude-code/README.md).
 4. [componentes/](componentes/) para diseñar sistemas: empieza por la [guía de decisión](componentes/README.md#guía-de-decisión).
 5. [experimentos/](experimentos/) para comprobar por tu cuenta lo aprendido.
 

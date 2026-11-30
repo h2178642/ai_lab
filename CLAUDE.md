@@ -20,9 +20,10 @@ evolucion/            cómo ha cambiado el uso de IA: de chat y prompts al harne
   tendencias/         hacia dónde va
 cursos/               resúmenes de cursos de Anthropic: cursos/<curso>/
 estandares/           MCP, Agent Skills, OWASP LLM, NIST AI RMF, AI Act
-claude-api/           producto: API, tool use, caching, modelos
-claude-code/          producto: CLI, instalación, settings
-agent-sdk/            producto: Agent SDK
+herramientas/         los productos y su uso concreto
+  claude-api/         API, tool use, caching, modelos
+  claude-code/        CLI, instalación, settings
+  agent-sdk/          Agent SDK
 componentes/          piezas con las que se construye un sistema
   <componente>/       README.md + documentos por tema + ejemplos/
   harness/ejemplos/   copias saneadas de configuración real
@@ -36,7 +37,7 @@ scripts/              utilidades TypeScript/Node
 specs/                specs y planes del flujo SDD
 ```
 
-Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; lo **específico del producto** (dónde se configura, flags) en `claude-code/` o `claude-api/`. Cada uno enlaza al otro y no repite contenido.
+Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; lo **específico del producto** (dónde se configura, flags) en `herramientas/` (`claude-code/`, `claude-api/`...). Cada uno enlaza al otro y no repite contenido.
 
 ## Contenido
 

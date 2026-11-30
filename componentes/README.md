@@ -31,6 +31,6 @@ _Pendiente de redactar tras contrastar con la documentación oficial._ Será una
 
 ## Reglas de esta carpeta
 
-- El concepto y los ejemplos viven aquí; lo específico del producto, en [claude-code/](../claude-code/) o [claude-api/](../claude-api/).
+- El concepto y los ejemplos viven aquí; lo específico del producto, en [herramientas/](../herramientas/README.md) ([claude-code/](../herramientas/claude-code/README.md), [claude-api/](../herramientas/claude-api/README.md)...).
 - Un ejemplo de una sola pieza va en `ejemplos/` de su componente. Los que combinan varias piezas, en [harness/ejemplos/](harness/ejemplos/).
 - Los ejemplos no se activan dentro del lab: usan `dot-claude/` y `CLAUDE.ejemplo.md`. Ver [harness/ejemplos/README.md](harness/ejemplos/README.md).
