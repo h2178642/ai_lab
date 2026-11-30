@@ -18,7 +18,7 @@ Todavía no hay ninguno. Los scripts de `scripts/` (TypeScript sobre Node) se de
 fundamentos/          conceptos generales de IA y LLMs
 evolucion/            cómo ha cambiado el uso de IA: de chat y prompts al harness actual
   tendencias/         hacia dónde va
-cursos/               resúmenes de cursos de Anthropic: cursos/<curso>/
+cursos/               resúmenes de cursos de Anthropic: cursos/<etapa>/<curso>.md
 estandares/           MCP, Agent Skills, OWASP LLM, NIST AI RMF, AI Act
 herramientas/         los productos y su uso concreto
   claude-api/         API, tool use, caching, modelos
@@ -45,7 +45,7 @@ Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; 
 - **Frontmatter obligatorio** en cada documento: `titulo`, `estado` (`borrador` | `revisado` | `obsoleto`), `fecha-verificacion`, `fuente`, `version` (modelo o herramienta a la que se refiere). Plantillas en `_meta/plantillas/`.
 - **Los datos de IA caducan.** Un dato sin `fecha-verificacion` es desinformación. Nombres de modelos, funciones de Claude Code y precios se contrastan con la documentación oficial antes de afirmarlos; no se escriben de memoria. Lo no contrastado queda en `borrador`.
 - **Resúmenes de cursos con palabras propias, nunca copiados**, y con la URL oficial del curso como fuente.
-- **Una sola copia de cada cosa.** Los cursos viven solo en `cursos/<curso>/`; las demás carpetas enlazan. Igual con los ficheros de harness: la copia real está en `componentes/harness/ejemplos/`.
+- **Una sola copia de cada cosa.** Los cursos viven solo en `cursos/<etapa>/<curso>.md`; las demás carpetas enlazan. Igual con los ficheros de harness: la copia real está en `componentes/harness/ejemplos/`.
 - **Glosario: un único documento, `glosario/README.md`, sin referencias.** Una entrada por término con una definición de **máximo 2 líneas** (unos 200 caracteres), con palabras propias y atemporal: sin cifras, precios ni funciones de producto que caduquen. Sin enlaces, fuentes, secciones `Relacionado` ni retroenlaces, y sin una nota por término. Lo que necesite desarrollo o fuentes va en `fundamentos/`, `componentes/` o `cursos/`. Orden alfabético por el nombre inglés, agrupado por letra inicial (puntuación como espacio, Ñ tras N); se mantiene a mano mientras no exista un script de comprobación.
 - **Nombre de un término: inglés correcto primero, español entre paréntesis.** Formato `Nombre inglés (nombre español)`, y si hay sigla, `Nombre inglés, SIGLA (nombre español)`: *Hallucination (alucinación)*, *Large language model, LLM (modelo de lenguaje grande)*, *Artificial intelligence, AI (inteligencia artificial, IA)* (si la sigla española difiere, va dentro del paréntesis). Se aplica **siempre** que se muestre el nombre como término: la entrada del glosario y la primera mención en cualquier documento. Reglas:
   - El nombre inglés se escribe como lo escribe la documentación oficial (`CLAUDE.md`, `Claude Code`, `README.md`, *fine-tuning*), no como lo escribió quien lo pidió.
@@ -66,7 +66,7 @@ El repositorio se lee en GitHub, así que la navegación debe funcionar ahí. Re
 - **Reciprocidad:** si A enlaza a B por una relación de pares, B enlaza a A. Cuando exista el script, calculará y escribirá los retroenlaces («Mencionado en») entre marcas `<!-- retroenlaces:inicio -->` y `<!-- retroenlaces:fin -->`; nada de editar a mano lo que haya entre ellas.
 - **Secuencias** (módulos de un curso, etapas de `evolucion/`): al pie, `← Anterior · Índice · Siguiente →`.
 - **Sin huérfanos:** todo documento debe tener al menos un enlace entrante desde el índice de su carpeta. Un documento sin enlaces entrantes no existe para quien navega.
-- **Cursos ↔ temas:** los resúmenes viven en `cursos/<curso>/`; los componentes enlazan a ellos, y cada curso enlaza de vuelta a lo que cubre.
+- **Cursos ↔ temas:** los resúmenes viven en `cursos/<etapa>/<curso>.md`; los componentes enlazan a ellos, y cada curso enlaza de vuelta a lo que cubre.
 
 ## Artefactos
 
@@ -88,7 +88,7 @@ Verificado el 2026-11-30. Repositorio recién creado: estructura y READMEs míni
 
 | Tema | Estado | Dónde |
 |---|---|---|
-| Catálogo de cursos de Anthropic por definir | Pendiente de indicar | `cursos/README.md` |
+| Cursos de Claude Academy: 1 resumido y 16 en esquema (lecciones sin leer) | Pendiente de leer y resumir | `cursos/README.md` |
 | Scripts (frescura, enlaces, glosario) | Sin escribir | `scripts/README.md` |
 | Escaneo de secretos antes de commitear | Sin configurar | `.gitignore` solo cubre nombres de fichero |
 | Skills propias del lab (`.claude/skills/`) | Sin crear | — |
