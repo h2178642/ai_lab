@@ -44,8 +44,7 @@ Usar un modelo ya entrenado se llama **inference (inferencia)**: se le da una en
 
 ```mermaid
 flowchart LR
-    D[Datos] --> E[Entrenamiento]
-    E --> M[Modelo: arquitectura + pesos]
+    D[Datos] --> P[Preentrenamiento] --> F[Ajuste fino] --> R[RLHF] --> M[Modelo: arquitectura + pesos]
     I[Entrada / contexto] --> M
     M --> S[Salida]
 ```
@@ -74,6 +73,17 @@ Sobre cómo se nombran y se mantienen:
 
 > **Dato que caduca:** qué modelos concretos están en cada nivel y en cada fase del ciclo cambia con frecuencia. Por eso este documento no los enumera: se consultan en la página de modelos de la documentación.
 
+El ciclo de vida de un modelo, según la documentación:
+
+```mermaid
+stateDiagram-v2
+    [*] --> Activo
+    Activo --> Legado
+    Legado --> Obsoleto
+    Obsoleto --> Retirado
+    Retirado --> [*]
+```
+
 ## Razonamiento y esfuerzo
 
 Muchos modelos actuales pueden **razonar** antes de responder. La documentación llama *thinking* al mecanismo por el que el modelo trabaja el problema en bloques de pensamiento previos a la respuesta, y distingue un modo **adaptativo** (el modelo decide si piensa y cuánto) de un modo manual con presupuesto de tokens. **Effort (esfuerzo)** es el ajuste, con ese nombre oficial, que controla cuántos tokens gasta el modelo en una respuesta, y por tanto cuánta minuciosidad ofrece frente a eficiencia.
@@ -90,6 +100,19 @@ La documentación afirma que, **incluso con temperatura cero**, los resultados n
 
 - **No es una base de datos.** No guarda hechos en un sitio al que consultar: tiene pesos que codifican patrones. Por eso puede equivocarse con apariencia fiable (*hallucination*, alucinación). El glosario oficial no ofrece una advertencia directa sobre alucinaciones: solo menciona que una IA «honesta» no debería alucinar. La idea de que el modelo no «consulta» datos propios es concepto general.
 - **No es un agente.** La documentación distingue acceso directo al modelo (la API de mensajes, con la que se construye el bucle del agente a mano) de un *agent harness* ya preparado que se ejecuta en infraestructura gestionada. Un agente es un modelo dentro de un [harness](../componentes/harness/README.md) con herramientas, permisos y un bucle que le deja actuar. El modelo solo produce salidas.
+<!-- fuente: ../diagramas/modelo-harness-agente.md -->
+```mermaid
+flowchart LR
+    subgraph Agente
+        H[Harness<br/>instrucciones, herramientas, permisos y bucle]
+        M[Modelo<br/>arquitectura + pesos]
+        H -- contexto --> M
+        M -- salida o petición de herramienta --> H
+    end
+    H -- acciones --> E[Entorno<br/>ficheros, comandos, servicios]
+    E -- resultados --> H
+```
+
 - **No es determinista del todo** (ver arriba).
 - **No lo sabe todo ni está al día.** Tiene un **corte de conocimiento**: la documentación distingue la fecha de corte de los datos de entrenamiento de la fecha hasta la que su conocimiento es más extenso y fiable, y ambas se publican por modelo (dato que caduca).
 - **No es una persona ni «entiende» como una.** Se describe mejor por lo que hace (predecir la continuación más adecuada) y por dónde falla, que por analogías humanas. Esta idea es de concepto general y no consta como tal en la documentación consultada.
@@ -109,6 +132,7 @@ Tampoco se leyeron las páginas enlazadas sobre identificadores y versiones, sob
 
 - [Tokens y tokenización](tokens.md) — la unidad en la que el modelo lee y escribe texto, con cómo se cuenta y qué se factura.
 - [Contexto y ventana de contexto](contexto.md) — la memoria de trabajo del modelo durante la inferencia.
+- [Diagrama: modelo, harness y agente](../diagramas/modelo-harness-agente.md) — el modelo dentro de un harness, reutilizable en otras notas.
 - [Glosario](../glosario/README.md#m) — la definición breve de *Model (modelo)* y de los términos de este documento.
 - [Evolución del uso de IA para desarrolladores](../evolucion/uso-de-ia-para-desarrolladores.md) — cómo se ha pasado de usar un modelo en un chat a rodearlo de un harness y agentes.
 - [Capacidades y limitaciones de la IA](../cursos/etapa1/ai-capabilities-and-limitations.md) — ficha del curso que profundiza en qué hacen bien y mal los modelos de lenguaje.

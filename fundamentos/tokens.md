@@ -30,6 +30,16 @@ Es el método con el que se decide cómo se parte el texto. La documentación se
 
 El método elegido afecta al rendimiento, al vocabulario del modelo y a cómo trata lo que no ha visto. Además, **cada modelo tiene su tokenizador**: el mismo texto puede dar un número distinto de tokens según el modelo.
 
+```mermaid
+flowchart LR
+    T[Texto] --> K[Tokenizador]
+    K --> N[Tokens]
+    N --> M[Modelo]
+    M --> O[Tokens de salida]
+    O --> X[Descodificación]
+    X --> R[Texto]
+```
+
 ## Por qué importa
 
 Los tokens son la medida de casi todo lo que limita o cuesta usar un modelo:

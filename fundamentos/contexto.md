@@ -40,11 +40,35 @@ Sobre el razonamiento de turnos anteriores:
 
 > **Dato que caduca:** en los modelos recientes la API conserva por defecto los bloques de razonamiento de turnos previos y cuentan como tokens de entrada. En los anteriores los descarta automáticamente. El razonamiento se factura como salida al generarse y, si se conserva, como entrada en las peticiones siguientes.
 
+<!-- fuente: ../diagramas/acumulacion-del-contexto.md -->
+```mermaid
+sequenceDiagram
+    participant A as Aplicación
+    participant M as Modelo
+    A->>M: Turno 1: instrucciones + mensaje 1
+    M-->>A: Respuesta 1
+    Note over A: Historial = mensaje 1 + respuesta 1
+    A->>M: Turno 2: instrucciones + historial + mensaje 2
+    M-->>A: Respuesta 2
+    Note over A,M: El contexto crece en cada turno hasta acercarse al límite de la ventana
+```
+
 ## Qué pasa cuando se llena
 
 - **Si la entrada sola supera la ventana**, la petición se rechaza con un error de petición inválida («prompt demasiado largo»), en todos los modelos.
 - **Si lo que se pasa es entrada más límite de salida:** en los modelos recientes la API acepta la petición y la generación se detiene al llegar al límite, con un motivo de parada propio (*model context window exceeded*). En los anteriores devuelve un error de validación. Es un **dato que caduca**.
 - **Truncado:** la documentación no describe un recorte automático en la API. Solo menciona que las interfaces de chat pueden gestionar la ventana descartando lo más antiguo, y eso no consta para la API.
+
+```mermaid
+flowchart TD
+    A[Petición] --> B{¿La entrada sola supera la ventana?}
+    B -- Sí --> E1[Error 400: prompt demasiado largo]
+    B -- No --> C{¿Entrada + límite de salida supera la ventana?}
+    C -- No --> G[Genera la respuesta]
+    C -- Sí --> D{¿Modelo reciente?}
+    D -- Sí --> H[Acepta y para al llegar al límite:<br/>model_context_window_exceeded]
+    D -- No --> E2[Error de validación]
+```
 
 ## Más contexto no es mejor contexto
 
@@ -102,6 +126,7 @@ En general, **no se debe asumir que el modelo sabe cuánto contexto le queda.**
 
 - [Tokens y tokenización](tokens.md) — la unidad en la que se mide la ventana y lo que cuesta.
 - [Qué es un modelo de IA](modelo-de-ia.md) — el modelo cuya memoria de trabajo es el contexto.
+- [Diagrama: delegación a un subagente](../diagramas/delegacion-a-subagente.md) — cómo se aísla el contexto de una tarea.
 - [Glosario](../glosario/README.md#c) — definiciones breves de *Context*, *Context window*, *Context engineering* y *Compaction*.
 - [Memoria](../componentes/memoria/README.md) — instrucciones y contexto persistentes entre sesiones, que se apoyan en estas técnicas.
 - [Subagentes](../componentes/subagentes/README.md) — aislar el contexto de una tarea en una ventana propia.

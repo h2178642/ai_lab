@@ -47,6 +47,8 @@ Se presenta como herramienta de codificación agéntica: entiende el código, ed
 ### 2. Cómo funciona Claude Code
 Explica el **bucle agéntico**: recibe una petición, reúne contexto, actúa, verifica y repite hasta terminar. Cubre la ventana de contexto y su compactación automática, las herramientas con las que decide cuándo actuar y los cuatro modos de permisos: manual, aceptar ediciones, modo plan y modo automático. Advierte de los riesgos de saltarse los permisos.
 
+Diagrama: [bucle del agente](../../diagramas/bucle-del-agente.md).
+
 ### 3. Instalación de Claude Code
 Repasa los requisitos y las vías de instalación (terminal, extensiones de IDE, aplicación de escritorio y web), y aconseja cuál usar según el caso. Según la lección, necesita un plan de pago o acceso mediante un proveedor de nube; son datos que cambian, así que conviene comprobarlos en la documentación oficial antes de apoyarse en ellos.
 
@@ -56,8 +58,15 @@ Muestra cómo alternar entre modos con una combinación de teclas y presenta el 
 ### 5. El flujo explorar → planificar → codificar → confirmar
 Propone cuatro fases. Explorar y planificar se hacen en modo plan; para codificar hace falta definir criterios de éxito y apoyarse en pruebas; para confirmar, una revisión por un subagente revisor antes del commit. Aconseja guardar en `CLAUDE.md` las soluciones a problemas que se repiten.
 
+```mermaid
+flowchart LR
+    E[Explorar<br/>modo plan] --> P[Planificar<br/>modo plan] --> C[Codificar<br/>criterios de éxito y pruebas] --> F[Confirmar]
+```
+
 ### 6. Gestión del contexto
 La ventana de contexto se llena y la compactación automática puede perder detalles. Tres comandos: `/compact` resume manteniendo el hilo, `/clear` empieza de cero y `/context` muestra el uso. Consejos: prompts específicos, desactivar los servidores MCP que no se usan y delegar en subagentes las tareas cuyo único valor es el resultado.
+
+Diagrama: [acumulación del contexto](../../diagramas/acumulacion-del-contexto.md).
 
 ### 7. Revisión de código
 Se revisa un cambio dos veces: primero lees el diff tú, y después pides una revisión desde un contexto limpio, sin el historial de la sesión que escribió el código.
@@ -71,6 +80,17 @@ Fichero Markdown en la raíz del proyecto que Claude lee al empezar cada sesión
 
 ### 9. Subagentes
 Claude puede delegar en subagentes que trabajan en paralelo, cada uno con su ventana de contexto aislada, y devuelven solo un resumen. Se definen en ficheros Markdown con frontmatter YAML, en `.claude/agents/` (proyecto) o `~/.claude/agents/` (todos los proyectos). La descripción dice cuándo se invoca. Se pueden personalizar con memoria persistente y precargando skills, que cargan su contenido completo en el contexto del subagente. Si la carpeta no existía al iniciar la sesión, hay que reiniciar Claude Code.
+
+<!-- fuente: ../../diagramas/delegacion-a-subagente.md -->
+```mermaid
+sequenceDiagram
+    participant P as Agente principal
+    participant S as Subagente (ventana propia)
+    P->>S: Tarea concreta
+    Note over S: Trabaja con contexto limpio y sus propias herramientas
+    S-->>P: Resumen condensado
+    Note over P: Solo el resumen entra en su contexto
+```
 
 ### 10. Skills
 Una skill es un fichero `SKILL.md` que enseña a Claude a hacer algo una vez, y que se aplica sola cuando es relevante según su descripción. A diferencia de `CLAUDE.md`, no se carga siempre: al inicio solo entran el nombre y la descripción. Puede ser personal o de proyecto. Los comandos personalizados se han fusionado en las skills, y una opción del frontmatter (`disable-model-invocation: true`) impide que Claude las lance por su cuenta. Regla práctica: si explicas lo mismo repetidamente, es candidata a skill.

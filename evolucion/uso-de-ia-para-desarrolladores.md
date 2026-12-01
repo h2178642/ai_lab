@@ -129,6 +129,17 @@ Es el ciclo que repite un agente hasta terminar la tarea, y el mecanismo que def
 - En *Building effective agents*, Anthropic describe un agente como un modelo que usa herramientas según el *feedback* del entorno, en un bucle. Necesita información real del entorno en cada paso (resultados de herramientas o de ejecutar código) para valorar su avance, admite condiciones de parada, como un número máximo de iteraciones, y puede pausarse para pedir revisión humana ([fuente](https://www.anthropic.com/research/building-effective-agents)).
 - Claude Code lo describe en tres fases que se solapan: reunir contexto, actuar y verificar ([fuente](https://code.claude.com/docs/en/how-claude-code-works.md)). El Agent SDK lo llama *agent loop* ([fuente](https://code.claude.com/docs/en/agent-sdk/agent-loop.md)).
 
+<!-- fuente: ../diagramas/bucle-del-agente.md -->
+```mermaid
+flowchart LR
+    P[Petición] --> C[Reunir contexto]
+    C --> A[Actuar<br/>herramientas]
+    A --> V[Verificar el resultado]
+    V --> T{¿Tarea completa?}
+    T -- No --> C
+    T -- Sí --> R[Respuesta]
+```
+
 Lo que cambia entre etapas es **quién cierra el bucle y cuánto dura** (criterio de este lab):
 
 | Etapas | Quién cierra el bucle |
@@ -174,6 +185,7 @@ Criterio de este lab, no una fuente externa:
 - [Tendencias](tendencias/README.md) — hacia dónde apuntan las etapas 6 a 9, planteado como hipótesis fechadas.
 - [Componentes](../componentes/README.md) — las piezas que se describen en la etapa 8 (hooks, skills, subagentes, harness).
 - [Qué es un modelo de IA](../fundamentos/modelo-de-ia.md) — el concepto de modelo sobre el que se apoyan todas las etapas.
+- [Diagrama: bucle del agente](../diagramas/bucle-del-agente.md) — el ciclo de la sección *Agentic loop*, reutilizable en otras notas.
 - [Glosario](../glosario/README.md) — definiciones de los términos que aparecen aquí.
 
 <!-- retroenlaces:inicio -->
