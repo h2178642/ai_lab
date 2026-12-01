@@ -124,8 +124,8 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **[Template (plantilla)](../componentes/plantillas/README.md)** — Prompt, `CLAUDE.md` o agente reutilizable que sirve de punto de partida para tareas parecidas.
 - **Tera operations per second, TOPS (billones de operaciones por segundo)** † — Medida de cuántos billones de operaciones por segundo puede ejecutar como máximo un chip de IA, normalmente con enteros de baja precisión; no equivale a rendimiento real.
 - **Test-driven development, TDD (desarrollo guiado por pruebas)** — Escribir primero una prueba que falla, luego el código mínimo que la pasa y después refactorizar.
-- **Token** — Unidad mínima de texto que procesa un modelo: una palabra, una subpalabra, un carácter o un byte.
-- **Tokenization (tokenización)** — Proceso de dividir un texto en tokens y convertirlos en números, que es la forma en que un modelo recibe y produce lenguaje.
+- **[Token](../fundamentos/tokens.md)** — Unidad mínima de texto que procesa un modelo: una palabra, una subpalabra, un carácter o un byte.
+- **[Tokenization (tokenización)](../fundamentos/tokens.md)** — Proceso de dividir un texto en tokens y convertirlos en números, que es la forma en que un modelo recibe y produce lenguaje.
 - **Tool (herramienta)** — Capacidad que un modelo puede invocar para actuar fuera del texto, como leer un fichero, ejecutar un comando o consultar un servicio.
 
 ## V

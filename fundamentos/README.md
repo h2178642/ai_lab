@@ -16,3 +16,4 @@ Conceptos generales de IA y LLMs: cómo funciona un modelo, tokens, ventana de c
 | Documento | De qué trata |
 |---|---|
 | [Qué es un modelo de IA](modelo-de-ia.md) | Qué es un modelo, de qué está hecho, cómo se entrena y se usa, y qué no es |
+| [Tokens y tokenización](tokens.md) | Qué es un token, cómo se cuenta, qué se factura y por qué importa |
