@@ -120,6 +120,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## T
 
 - **Temperature (temperatura)** — Parámetro que regula la aleatoriedad de las respuestas: valores bajos las vuelven más predecibles y valores altos, más variadas.
+- **[Template (plantilla)](../componentes/plantillas/README.md)** — Prompt, `CLAUDE.md` o agente reutilizable que sirve de punto de partida para tareas parecidas.
 - **Tera operations per second, TOPS (billones de operaciones por segundo)** † — Medida de cuántos billones de operaciones por segundo puede ejecutar como máximo un chip de IA, normalmente con enteros de baja precisión; no equivale a rendimiento real.
 - **Test-driven development, TDD (desarrollo guiado por pruebas)** — Escribir primero una prueba que falla, luego el código mínimo que la pasa y después refactorizar.
 - **Token** — Unidad mínima de texto que procesa un modelo: una palabra, una subpalabra, un carácter o un byte.
