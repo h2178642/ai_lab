@@ -34,11 +34,11 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Chain of thought (cadena de pensamiento)** — Técnica en la que el modelo razona paso a paso antes de responder, lo que suele mejorar los resultados en tareas complejas.
 - **[Claude Code](../herramientas/claude-code/README.md)** — Herramienta de codificación agéntica de Anthropic que lee código, edita ficheros y ejecuta comandos desde la terminal, el IDE u otras interfaces.
 - **[CLAUDE.md](../componentes/memoria/README.md)** — Fichero Markdown de instrucciones persistentes, escrito por la persona, que Claude Code carga al inicio de cada sesión.
-- **Compaction (compactación)** † — Resumir la conversación para liberar espacio en la ventana de contexto y poder seguir trabajando sin perder lo esencial.
+- **[Compaction (compactación)](../fundamentos/contexto.md)** † — Resumir la conversación para liberar espacio en la ventana de contexto y poder seguir trabajando sin perder lo esencial.
 - **[Computation graph (grafo de cómputo)](../evolucion/uso-de-ia-para-desarrolladores.md#grafos)** — Grafo dirigido de operaciones y variables que representa el cálculo de una red neuronal y permite entrenarla.
-- **Context (contexto)** — Toda la información que el modelo tiene disponible al generar una respuesta: instrucciones, conversación, documentos y resultados de herramientas.
-- **Context engineering (ingeniería de contexto)** † — Disciplina de decidir qué información entra en el contexto del modelo y cuándo, para que tenga lo necesario sin saturarlo.
-- **Context window (ventana de contexto)** — Cantidad máxima de texto, medida en tokens, que un modelo puede considerar a la vez: instrucciones, conversación y resultados de herramientas.
+- **[Context (contexto)](../fundamentos/contexto.md)** — Toda la información que el modelo tiene disponible al generar una respuesta: instrucciones, conversación, documentos y resultados de herramientas.
+- **[Context engineering (ingeniería de contexto)](../fundamentos/contexto.md)** † — Disciplina de decidir qué información entra en el contexto del modelo y cuándo, para que tenga lo necesario sin saturarlo.
+- **[Context window (ventana de contexto)](../fundamentos/contexto.md)** — Cantidad máxima de texto, medida en tokens, que un modelo puede considerar a la vez: instrucciones, conversación y resultados de herramientas.
 
 ## E
 

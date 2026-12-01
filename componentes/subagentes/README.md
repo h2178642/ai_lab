@@ -26,3 +26,5 @@ _Aún no hay documentos por tema._
 Ver [ejemplos/](ejemplos/).
 
 ## Relacionado
+
+- [Contexto y ventana de contexto](../../fundamentos/contexto.md) — aislar el contexto de una tarea en una ventana propia.

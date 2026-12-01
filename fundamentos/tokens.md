@@ -34,7 +34,7 @@ El método elegido afecta al rendimiento, al vocabulario del modelo y a cómo tr
 
 Los tokens son la medida de casi todo lo que limita o cuesta usar un modelo:
 
-- **Ventana de contexto:** el límite de lo que cabe en una petición se mide en tokens. Cuenta todo lo que se envía (instrucciones, mensajes, definiciones de herramientas, imágenes, documentos) y también lo que el modelo genera, incluido el razonamiento. Se desarrollará en un documento propio de esta carpeta.
+- **Ventana de contexto:** el límite de lo que cabe en una petición se mide en tokens. Cuenta todo lo que se envía (instrucciones, mensajes, definiciones de herramientas, imágenes, documentos) y también lo que el modelo genera, incluido el razonamiento. Se desarrolla en [Contexto y ventana de contexto](contexto.md).
 - **Límite de salida:** se fija también en tokens, y el razonamiento del modelo cuenta dentro de él.
 - **Coste y latencia:** lo que se factura y el tiempo de respuesta crecen con los tokens procesados.
 
@@ -76,6 +76,7 @@ La documentación consultada **no da**:
 ## Relacionado
 
 - [Qué es un modelo de IA](modelo-de-ia.md) — el concepto de modelo, que lee y produce tokens, no palabras.
+- [Contexto y ventana de contexto](contexto.md) — qué entra en el contexto y qué pasa cuando se llena la ventana que se mide en tokens.
 - [Glosario](../glosario/README.md#t) — definiciones breves de *Token* y *Tokenization*.
 - [Capacidades y limitaciones de la IA](../cursos/etapa1/ai-capabilities-and-limitations.md) — ficha del curso que parte de la predicción del siguiente token.
 

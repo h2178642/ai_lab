@@ -26,3 +26,5 @@ _Aún no hay documentos por tema._
 Ver [ejemplos/](ejemplos/).
 
 ## Relacionado
+
+- [Contexto y ventana de contexto](../../fundamentos/contexto.md) — el contexto como memoria de trabajo y las técnicas que lo gestionan, entre ellas la herramienta de memoria.

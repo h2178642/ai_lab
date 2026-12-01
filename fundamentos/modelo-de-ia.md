@@ -108,6 +108,7 @@ Tampoco se leyeron las páginas enlazadas sobre identificadores y versiones, sob
 ## Relacionado
 
 - [Tokens y tokenización](tokens.md) — la unidad en la que el modelo lee y escribe texto, con cómo se cuenta y qué se factura.
+- [Contexto y ventana de contexto](contexto.md) — la memoria de trabajo del modelo durante la inferencia.
 - [Glosario](../glosario/README.md#m) — la definición breve de *Model (modelo)* y de los términos de este documento.
 - [Evolución del uso de IA para desarrolladores](../evolucion/uso-de-ia-para-desarrolladores.md) — cómo se ha pasado de usar un modelo en un chat a rodearlo de un harness y agentes.
 - [Capacidades y limitaciones de la IA](../cursos/etapa1/ai-capabilities-and-limitations.md) — ficha del curso que profundiza en qué hacen bien y mal los modelos de lenguaje.
