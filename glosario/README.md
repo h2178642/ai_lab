@@ -99,6 +99,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Pretraining (preentrenamiento)** — Fase inicial en la que un modelo aprende patrones del lenguaje a partir de enormes cantidades de texto, antes de cualquier ajuste posterior.
 - **Prompt** — Texto de entrada con el que se pide algo a un modelo: instrucciones, contexto, ejemplos y la pregunta o tarea.
 - **Prompt caching (caché de prompts)** — Reutilizar el procesamiento de la parte repetida de un prompt entre llamadas para reducir latencia y coste.
+- **Prompt engineering (ingeniería de prompts)** — Disciplina de redactar y refinar las instrucciones, el contexto y los ejemplos de un prompt para que el modelo dé respuestas más fiables y útiles.
 - **Prompt injection (inyección de prompts)** — Ataque en el que un texto malicioso, en la entrada o en datos externos, intenta que el modelo ignore sus instrucciones y haga otra cosa.
 
 ## R
