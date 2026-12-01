@@ -52,7 +52,10 @@ Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; 
   - **Nombre propio o idéntico en español → sin paréntesis** (`Claude Code`, `CLAUDE.md`, *token*). No se inventa una traducción que nadie usa.
   - Si la traducción española no es de uso establecido, se marca con `†` en el glosario (la nota al pie lo explica) hasta contrastarla; no se presenta como oficial.
   - Fuera del glosario, tras la primera mención basta el nombre inglés.
-- **Diagramas:** Mermaid. Si se usa en un solo documento, va en línea; si se reutiliza, en `diagramas/`.
+- **Diagramas:** Mermaid, y se usan siempre que aclaren más que el texto, sobre todo para **flujos** (secuencias, ciclos, decisiones, ciclos de vida). Al redactar o revisar una nota se valora si hay un flujo que merezca diagrama; no se añaden por decorar.
+  - Si solo sirve en un documento, va en línea en ese documento.
+  - Si puede servir en más de una nota, vive en `diagramas/<slug>.md` (un fichero por diagrama, con frontmatter, miga, el bloque `mermaid`, una línea de qué muestra y `Relacionado` con las notas que lo usan) y se añade al índice de `diagramas/`.
+  - Markdown no permite incluir un fichero dentro de otro, así que las notas **enlazan** el diagrama (`[Diagrama: …](../diagramas/<slug>.md)`). Solo si es corto y aporta verlo sin salir de la nota, se copia el bloque debajo de un comentario `<!-- fuente: ../diagramas/<slug>.md -->`; la copia no se edita y manda el original.
 - Los componentes se crean con su `README.md` mínimo; no se añaden carpetas que nadie vaya a llenar.
 
 ## Navegación y enlaces
