@@ -1,6 +1,5 @@
 ---
 titulo: Evolución del uso de IA para desarrolladores
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: hitos contrastados con fuentes primarias donde se indica; ver cada etapa y la sección «Qué no está confirmado»
 version: n/a

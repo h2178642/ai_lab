@@ -1,6 +1,5 @@
 ---
 titulo: Glosario
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: definiciones propias, sin referencias por decisión del proyecto
 version: n/a

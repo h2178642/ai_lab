@@ -1,6 +1,5 @@
 ---
 titulo: Claude Code 101
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/claude-code-101/what-is-claude-code
 version: curso de 12 lecciones consultado el 2026-11-30; las páginas no muestran fecha de publicación (pie «© 2026 Anthropic PBC»)

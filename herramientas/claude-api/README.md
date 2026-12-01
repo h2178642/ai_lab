@@ -1,6 +1,5 @@
 ---
 titulo: Claude API
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: pendiente
 version: pendiente

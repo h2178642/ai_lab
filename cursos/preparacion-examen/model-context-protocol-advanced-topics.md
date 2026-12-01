@@ -1,6 +1,5 @@
 ---
 titulo: "Model Context Protocol: Temas avanzados"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/model-context-protocol-advanced-topics
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

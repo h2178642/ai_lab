@@ -1,6 +1,5 @@
 ---
 titulo: "Itinerario de preparación Developer – Foundations"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://anthropic-partners.skilljar.com/path/claude-certified-developer-foundations
 version: datos facilitados por el usuario; la página no se pudo leer (HTTP 403 a la lectura automática)

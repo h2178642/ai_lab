@@ -1,6 +1,5 @@
 ---
 titulo: <Nombre del ejemplo>
-estado: borrador
 fecha-verificacion: AAAA-MM-DD
 fuente: <URL de la documentación que lo respalda>
 version: <modelo o herramienta>

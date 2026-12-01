@@ -1,6 +1,5 @@
 ---
 titulo: "Construir equipos humano-agente efectivos (beta)"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/building-effective-human-agent-teams
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

@@ -1,6 +1,5 @@
 ---
 titulo: "Claude Code en acción"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/claude-code-in-action
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

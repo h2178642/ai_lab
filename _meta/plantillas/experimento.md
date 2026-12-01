@@ -1,6 +1,5 @@
 ---
 titulo: <Título del experimento>
-estado: borrador
 fecha-verificacion: AAAA-MM-DD
 fuente: <de dónde sale la idea>
 version: <modelo y versión de herramienta usados>

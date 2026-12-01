@@ -1,6 +1,5 @@
 ---
 titulo: "Introducción a Claude Cowork"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/introduction-to-claude-cowork
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

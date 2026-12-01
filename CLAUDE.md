@@ -42,8 +42,8 @@ Reparto entre carpetas: el **concepto y sus ejemplos** viven en `componentes/`; 
 ## Contenido
 
 - **Idioma:** español, con los términos técnicos en inglés (*prompt*, *tool use*, *hook*).
-- **Frontmatter obligatorio** en cada documento: `titulo`, `estado` (`borrador` | `revisado` | `obsoleto`), `fecha-verificacion`, `fuente`, `version` (modelo o herramienta a la que se refiere). Plantillas en `_meta/plantillas/`.
-- **Los datos de IA caducan.** Un dato sin `fecha-verificacion` es desinformación. Nombres de modelos, funciones de Claude Code y precios se contrastan con la documentación oficial antes de afirmarlos; no se escriben de memoria. Lo no contrastado queda en `borrador`.
+- **Frontmatter obligatorio** en cada documento: `titulo`, `fecha-verificacion`, `fuente`, `version` (modelo o herramienta a la que se refiere). Plantillas en `_meta/plantillas/`.
+- **Los datos de IA caducan.** Un dato sin `fecha-verificacion` es desinformación. Nombres de modelos, funciones de Claude Code y precios se contrastan con la documentación oficial antes de afirmarlos; no se escriben de memoria. Lo no contrastado se marca como tal en el propio texto.
 - **Resúmenes de cursos con palabras propias, nunca copiados**, y con la URL oficial del curso como fuente.
 - **Una sola copia de cada cosa.** Los cursos viven solo en `cursos/<etapa>/<curso>.md`; las demás carpetas enlazan. Igual con los ficheros de harness: la copia real está en `componentes/harness/ejemplos/`.
 - **Glosario: un único documento, `glosario/README.md`, sin referencias.** Una entrada por término con una definición de **máximo 2 líneas** (unos 200 caracteres), con palabras propias y atemporal: sin cifras, precios ni funciones de producto que caduquen. Sin enlaces, fuentes, secciones `Relacionado` ni retroenlaces, y sin una nota por término. Lo que necesite desarrollo o fuentes va en `fundamentos/`, `componentes/` o `cursos/`. Orden alfabético por el nombre inglés, agrupado por letra inicial (puntuación como espacio, Ñ tras N); se mantiene a mano mientras no exista un script de comprobación.

@@ -1,6 +1,5 @@
 ---
 titulo: "Uso de herramientas con la Messages API"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/tool-use-with-the-messages-api
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

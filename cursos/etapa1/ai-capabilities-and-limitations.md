@@ -1,6 +1,5 @@
 ---
 titulo: "Capacidades y limitaciones de la IA"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/ai-capabilities-and-limitations
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

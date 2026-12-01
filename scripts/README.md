@@ -7,7 +7,7 @@ Utilidades en TypeScript sobre Node. **Aún sin escribir.** Previstos, cada uno 
 | Script | Función |
 |---|---|
 | Comprobar glosario | Verifica el orden alfabético, la agrupación por letra, que cada definición no pase de 2 líneas y que no haya enlaces |
-| Control de frescura | Lista documentos con `fecha-verificacion` de más de 90 días o `estado: obsoleto` |
+| Control de frescura | Lista documentos con `fecha-verificacion` de más de 90 días |
 | Comprobar enlaces | Detecta enlaces rotos (incluidas anclas), documentos huérfanos sin enlace entrante desde el índice de su carpeta, y documentos sin sección `Relacionado` |
 | Retroenlaces | Calcula quién enlaza a cada documento y escribe «Mencionado en» entre las marcas `<!-- retroenlaces:inicio -->` y `<!-- retroenlaces:fin -->` |
 | Migas de pan | Comprueba que cada documento tiene su miga de pan y que coincide con su ruta |

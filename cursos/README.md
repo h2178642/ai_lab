@@ -1,6 +1,5 @@
 ---
 titulo: Cursos
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses
 version: catálogo consultado el 2026-11-30
@@ -18,7 +17,7 @@ Notas sobre los cursos de formación de Anthropic (Claude Academy), una por curs
 
 | Curso | Perfiles | Estado |
 |---|---|---|
-| [Claude Code 101](etapa1/claude-code-101.md) | Desarrollo, Funcional, Gestión | resumido (borrador) |
+| [Claude Code 101](etapa1/claude-code-101.md) | Desarrollo, Funcional, Gestión | resumido |
 | [Claude Code en acción](etapa1/claude-code-in-action.md) | Desarrollo | esquema |
 | [Introducción a las Agent Skills](etapa1/introduction-to-agent-skills.md) | Desarrollo | esquema |
 | [Introducción a los subagentes](etapa1/introduction-to-subagents.md) | Desarrollo | esquema |

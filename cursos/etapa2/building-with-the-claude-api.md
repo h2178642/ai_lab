@@ -1,6 +1,5 @@
 ---
 titulo: "Desarrollando con la Claude API"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/building-with-the-claude-api
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

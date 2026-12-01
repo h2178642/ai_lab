@@ -1,6 +1,5 @@
 ---
 titulo: "Introducción a las Agent Skills"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/introduction-to-agent-skills
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

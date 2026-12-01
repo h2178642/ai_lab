@@ -1,6 +1,5 @@
 ---
 titulo: "Claude Platform 101"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/claude-platform-101
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

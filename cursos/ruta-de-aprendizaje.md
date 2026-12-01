@@ -1,6 +1,5 @@
 ---
 titulo: Ruta de aprendizaje
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: plan de formación facilitado por el usuario; cursos verificados contra https://academy.claude.com/es/courses
 version: catálogo consultado el 2026-11-30

@@ -1,6 +1,5 @@
 ---
 titulo: <Nombre del curso>
-estado: borrador
 fecha-verificacion: AAAA-MM-DD
 fuente: <URL oficial del curso>
 version: <versión del curso o fecha de consulta>

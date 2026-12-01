@@ -1,6 +1,5 @@
 ---
 titulo: "AI Fluency: Marco y fundamentos"
-estado: borrador
 fecha-verificacion: 2026-11-30
 fuente: https://academy.claude.com/es/courses/ai-fluency-framework-foundations
 version: esquema verificado el 2026-11-30; solo se abrió la primera lección

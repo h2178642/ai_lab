@@ -2,7 +2,7 @@
 
 Laboratorio de aprendizaje y documentación sobre inteligencia artificial, centrado en la tecnología de Anthropic. Reúne resúmenes de sus cursos de formación, notas sobre herramientas y estándares, ejemplos reproducibles y experimentos.
 
-> Son apuntes personales, no material oficial de Anthropic. Los datos sobre IA caducan: cada documento indica su `fecha-verificacion` y su `estado`.
+> Son apuntes personales, no material oficial de Anthropic. Los datos sobre IA caducan: cada documento indica su `fecha-verificacion`.
 
 ## Mapa
 
@@ -32,7 +32,7 @@ Laboratorio de aprendizaje y documentación sobre inteligencia artificial, centr
 ## Convenciones
 
 - Documentación en **español**, con los términos técnicos en inglés. Ejemplos de código en **TypeScript**.
-- Todo documento lleva frontmatter con `estado`, `fecha-verificacion`, `fuente` y `version`. Plantillas en [_meta/plantillas/](_meta/plantillas/).
+- Todo documento lleva frontmatter con `fecha-verificacion`, `fuente` y `version`. Plantillas en [_meta/plantillas/](_meta/plantillas/).
 - Los resúmenes de cursos están escritos con palabras propias y citan la fuente oficial.
 - Los ejemplos de harness son copias saneadas y fechadas; no se activan dentro del repositorio. Instrucciones en cada ejemplo.
 - Reglas completas para quien edita (persona o Claude) en [CLAUDE.md](CLAUDE.md).
