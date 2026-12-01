@@ -77,6 +77,7 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 
 - [Ruta de aprendizaje](../ruta-de-aprendizaje.md) — en qué etapa y para qué perfil está recomendado.
 - [Cursos](../README.md) — índice y estado de todos los cursos.
+- [Qué es un modelo de IA](../../fundamentos/modelo-de-ia.md) — el concepto base sobre el que se razonan las capacidades y limitaciones.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

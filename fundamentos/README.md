@@ -10,3 +10,9 @@ version: n/a
 # Fundamentos
 
 Conceptos generales de IA y LLMs: cómo funciona un modelo, tokens, ventana de contexto, prompting, límites y alucinaciones, seguridad y ética. Los términos clave se definen en el [glosario](../glosario/README.md).
+
+## Documentos
+
+| Documento | De qué trata |
+|---|---|
+| [Qué es un modelo de IA](modelo-de-ia.md) | Qué es un modelo, de qué está hecho, cómo se entrena y se usa, y qué no es |
