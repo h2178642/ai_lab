@@ -124,6 +124,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Tera operations per second, TOPS (billones de operaciones por segundo)** † — Medida de cuántos billones de operaciones por segundo puede ejecutar como máximo un chip de IA, normalmente con enteros de baja precisión; no equivale a rendimiento real.
 - **Test-driven development, TDD (desarrollo guiado por pruebas)** — Escribir primero una prueba que falla, luego el código mínimo que la pasa y después refactorizar.
 - **Token** — Unidad mínima de texto que procesa un modelo: una palabra, una subpalabra, un carácter o un byte.
+- **Tokenization (tokenización)** — Proceso de dividir un texto en tokens y convertirlos en números, que es la forma en que un modelo recibe y produce lenguaje.
 - **Tool (herramienta)** — Capacidad que un modelo puede invocar para actuar fuera del texto, como leer un fichero, ejecutar un comando o consultar un servicio.
 
 ## V
