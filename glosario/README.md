@@ -47,6 +47,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## F
 
 - **Fine-tuning (ajuste fino)** — Seguir entrenando un modelo ya preentrenado con datos adicionales para que adopte los patrones de ese conjunto.
+- **Frontmatter** — Bloque de metadatos, normalmente en YAML, al principio de un fichero Markdown y delimitado por líneas `---`, que describe el documento.
 
 ## G
 
