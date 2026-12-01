@@ -131,6 +131,7 @@ Tampoco se leyeron las páginas enlazadas sobre identificadores y versiones, sob
 ## Relacionado
 
 - [Tokens y tokenización](tokens.md) — la unidad en la que el modelo lee y escribe texto, con cómo se cuenta y qué se factura.
+- [Límites y alucinaciones](limites-y-alucinaciones.md) — dónde falla un modelo y cómo reducir los errores.
 - [Prompting](prompting.md) — cómo se le pide algo a un modelo y por qué su respuesta depende de ello.
 - [Contexto y ventana de contexto](contexto.md) — la memoria de trabajo del modelo durante la inferencia.
 - [Diagrama: modelo, harness y agente](../diagramas/modelo-harness-agente.md) — el modelo dentro de un harness, reutilizable en otras notas.

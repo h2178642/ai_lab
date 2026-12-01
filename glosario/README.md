@@ -54,12 +54,12 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## G
 
 - **[Graph (grafo)](../evolucion/uso-de-ia-para-desarrolladores.md#grafos)** — Estructura de nodos y aristas. En IA tiene tres usos distintos: grafo de conocimiento, de agentes y de cómputo.
-- **Grounding (anclaje)** † — Apoyar las respuestas de un modelo en información verificable, como documentos o datos aportados, para reducir las alucinaciones.
+- **[Grounding (anclaje)](../fundamentos/limites-y-alucinaciones.md)** † — Apoyar las respuestas de un modelo en información verificable, como documentos o datos aportados, para reducir las alucinaciones.
 - **Guardrails (barreras de seguridad)** † — Controles que limitan lo que un modelo o agente puede decir o hacer, antes, durante o después de generar la respuesta.
 
 ## H
 
-- **Hallucination (alucinación)** — Texto que un modelo genera con apariencia fiable pero factualmente incorrecto o incoherente con el contexto dado.
+- **[Hallucination (alucinación)](../fundamentos/limites-y-alucinaciones.md)** — Texto que un modelo genera con apariencia fiable pero factualmente incorrecto o incoherente con el contexto dado.
 - **[Harness](../componentes/harness/README.md)** — Conjunto de instrucciones, herramientas, permisos y entorno de ejecución que rodea a un modelo y lo convierte en un agente capaz de actuar.
 - **[Hook](../componentes/hooks/README.md)** — Automatismo que el harness ejecuta en un punto concreto del ciclo de trabajo, por ejemplo antes o después de usar una herramienta.
 
@@ -106,7 +106,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 - **README.md** — Fichero Markdown en la raíz de un repositorio o carpeta que explica qué contiene y cómo usarlo, dirigido a personas.
 - **Reinforcement learning, RL (aprendizaje por refuerzo)** — Entrenamiento en el que un sistema aprende a actuar por ensayo y error, guiado por una señal de recompensa.
-- **Retrieval-augmented generation, RAG (generación aumentada por recuperación)** — Técnica que busca información relevante en una fuente externa y la añade al prompt para que el modelo responda apoyándose en ella.
+- **[Retrieval-augmented generation, RAG (generación aumentada por recuperación)](../fundamentos/limites-y-alucinaciones.md)** — Técnica que busca información relevante en una fuente externa y la añade al prompt para que el modelo responda apoyándose en ella.
 
 ## S
 

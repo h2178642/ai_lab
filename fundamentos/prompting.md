@@ -104,6 +104,7 @@ El prompt es una palanca entre varias. Funcionan junto con él los **ejemplos** 
 
 - [Contexto y ventana de contexto](contexto.md) — qué entra en el contexto del modelo, de lo que el prompt es solo una parte.
 - [Qué es un modelo de IA](modelo-de-ia.md) — el razonamiento, el esfuerzo y el no determinismo que condicionan cómo responde un modelo a un prompt.
+- [Límites y alucinaciones](limites-y-alucinaciones.md) — el permiso para decir «no sé» y otras técnicas contra las alucinaciones.
 - [Introducción a las evaluaciones](../cursos/etapa2/introduction-to-evals.md) — ficha del curso sobre medir si un prompt cumple lo esperado.
 - [Glosario](../glosario/README.md#p) — definiciones breves de *Prompt*, *System prompt* y *Prompt engineering*.
 

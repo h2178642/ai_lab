@@ -19,3 +19,4 @@ Conceptos generales de IA y LLMs: cómo funciona un modelo, tokens, ventana de c
 | [Tokens y tokenización](tokens.md) | Qué es un token, cómo se cuenta, qué se factura y por qué importa |
 | [Contexto y ventana de contexto](contexto.md) | Qué entra en el contexto, qué pasa al llenarse la ventana y cómo se gestiona |
 | [Prompting](prompting.md) | Cómo formular lo que se pide a un modelo: antes de escribir, técnicas y errores típicos |
+| [Límites y alucinaciones](limites-y-alucinaciones.md) | Qué es una alucinación, por qué ocurre, otros límites del modelo y cómo reducirlas |
