@@ -41,6 +41,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 ## E
 
+- **Effort (esfuerzo)** † — Ajuste de cuánto razonamiento dedica un modelo a una respuesta: más esfuerzo suele mejorar el resultado a costa de más latencia y consumo de tokens.
 - **Embedding** — Representación numérica (un vector) de un texto u otro dato, en la que lo semánticamente parecido queda cerca.
 - **Evaluation, eval (evaluación)** — Prueba sistemática, con casos y criterios definidos, que mide si un prompt, un modelo o un agente cumple lo esperado.
 
