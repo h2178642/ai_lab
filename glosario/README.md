@@ -106,6 +106,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 - **README.md** — Fichero Markdown en la raíz de un repositorio o carpeta que explica qué contiene y cómo usarlo, dirigido a personas.
 - **Reinforcement learning, RL (aprendizaje por refuerzo)** — Entrenamiento en el que un sistema aprende a actuar por ensayo y error, guiado por una señal de recompensa.
+- **Retrieval-augmented generation, RAG (generación aumentada por recuperación)** — Técnica que busca información relevante en una fuente externa y la añade al prompt para que el modelo responda apoyándose en ella.
 
 ## S
 
