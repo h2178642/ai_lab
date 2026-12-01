@@ -1,8 +1,8 @@
 ---
 titulo: Diagramas
 fecha-verificacion: 2026-11-30
-fuente: pendiente
-version: pendiente
+fuente: n/a
+version: n/a
 ---
 
 [AI Lab](../README.md) › Diagramas

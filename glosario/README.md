@@ -80,8 +80,8 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## M
 
 - **Machine learning (aprendizaje automático)** — Rama de la IA en la que un sistema mejora en una tarea a partir de datos, en lugar de seguir reglas escritas a mano.
-- **Model Context Protocol, MCP (protocolo de contexto de modelo)** † — Protocolo abierto que estandariza cómo se conectan a un modelo herramientas y fuentes de datos externas mediante servidores.
 - **Model (modelo)** — Programa entrenado con datos que, dada una entrada, produce una salida; aquí, normalmente un modelo de lenguaje como Claude.
+- **Model Context Protocol, MCP (protocolo de contexto de modelo)** † — Protocolo abierto que estandariza cómo se conectan a un modelo herramientas y fuentes de datos externas mediante servidores.
 
 ## N
 

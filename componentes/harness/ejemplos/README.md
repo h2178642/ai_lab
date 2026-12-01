@@ -1,3 +1,10 @@
+---
+titulo: Ejemplos de harness
+fecha-verificacion: 2026-12-01
+fuente: n/a
+version: n/a
+---
+
 [AI Lab](../../../README.md) › [Componentes](../../README.md) › [Harness](../README.md) › Ejemplos de harness
 
 # Ejemplos de harness

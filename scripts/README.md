@@ -1,3 +1,10 @@
+---
+titulo: Scripts
+fecha-verificacion: 2026-12-01
+fuente: n/a
+version: n/a
+---
+
 [AI Lab](../README.md) › Scripts
 
 # Scripts
