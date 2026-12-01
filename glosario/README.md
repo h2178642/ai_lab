@@ -1,7 +1,7 @@
 ---
 titulo: Glosario
 fecha-verificacion: 2026-11-30
-fuente: definiciones propias, sin referencias por decisión del proyecto
+fuente: definiciones propias, sin fuentes por decisión del proyecto
 version: n/a
 ---
 
@@ -9,7 +9,7 @@ version: n/a
 
 # Glosario
 
-Documento único. Cada término tiene una definición de máximo dos líneas, con palabras propias y sin enlaces ni fuentes. Quien necesite el detalle lo encontrará en [fundamentos/](../fundamentos/README.md), [componentes/](../componentes/README.md) o [cursos/](../cursos/README.md).
+Documento único. Cada término tiene una definición de máximo dos líneas, con palabras propias y sin fuentes. El único enlace es el del nombre del término a la nota del proyecto que lo desarrolla, si existe. Quien necesite el detalle lo encontrará en [fundamentos/](../fundamentos/README.md), [componentes/](../componentes/README.md) o [cursos/](../cursos/README.md).
 
 Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un nombre propio o es idéntico. Orden: alfabético por el nombre inglés, agrupado por letra inicial. † = traducción propuesta por este lab, no de uso establecido.
 
@@ -17,10 +17,10 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 ## A
 
-- **Agent (agente)** — Sistema en el que un modelo decide por sí mismo los pasos y el uso de herramientas para cumplir un objetivo.
-- **Agent graph (grafo de agentes)** † — Flujo de trabajo modelado como nodos (pasos o agentes) y aristas (transiciones) que fijan cómo se orquestan.
-- **Agent loop (bucle del agente)** † — Ciclo que repite un agente (reunir contexto, actuar y verificar el resultado) hasta completar la tarea.
-- **Agent memory (memoria de agente)** † — Información que un agente conserva entre sesiones para no empezar de cero cada vez.
+- **[Agent (agente)](../componentes/agentes/README.md)** — Sistema en el que un modelo decide por sí mismo los pasos y el uso de herramientas para cumplir un objetivo.
+- **[Agent graph (grafo de agentes)](../evolucion/uso-de-ia-para-desarrolladores.md#grafos)** † — Flujo de trabajo modelado como nodos (pasos o agentes) y aristas (transiciones) que fijan cómo se orquestan.
+- **[Agent loop (bucle del agente)](../evolucion/uso-de-ia-para-desarrolladores.md#agentic-loop-bucle-del-agente)** † — Ciclo que repite un agente (reunir contexto, actuar y verificar el resultado) hasta completar la tarea.
+- **[Agent memory (memoria de agente)](../componentes/memoria/README.md)** † — Información que un agente conserva entre sesiones para no empezar de cero cada vez.
 - **Agent teams (equipos de agentes)** † — Varias sesiones de agente independientes que se coordinan entre sí; no son subagentes, que dependen de un agente principal.
 - **Agentic development (desarrollo agéntico)** † — Desarrollo de software en el que un agente lee código, ejecuta comandos y hace cambios, y la persona dirige y verifica.
 - **Artificial intelligence, AI (inteligencia artificial, IA)** — Campo que construye sistemas capaces de tareas que normalmente exigen inteligencia humana, como percibir, razonar o aprender.
@@ -32,10 +32,10 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## C
 
 - **Chain of thought (cadena de pensamiento)** — Técnica en la que el modelo razona paso a paso antes de responder, lo que suele mejorar los resultados en tareas complejas.
-- **Claude Code** — Herramienta de codificación agéntica de Anthropic que lee código, edita ficheros y ejecuta comandos desde la terminal, el IDE u otras interfaces.
-- **CLAUDE.md** — Fichero Markdown de instrucciones persistentes, escrito por la persona, que Claude Code carga al inicio de cada sesión.
+- **[Claude Code](../herramientas/claude-code/README.md)** — Herramienta de codificación agéntica de Anthropic que lee código, edita ficheros y ejecuta comandos desde la terminal, el IDE u otras interfaces.
+- **[CLAUDE.md](../componentes/memoria/README.md)** — Fichero Markdown de instrucciones persistentes, escrito por la persona, que Claude Code carga al inicio de cada sesión.
 - **Compaction (compactación)** † — Resumir la conversación para liberar espacio en la ventana de contexto y poder seguir trabajando sin perder lo esencial.
-- **Computation graph (grafo de cómputo)** — Grafo dirigido de operaciones y variables que representa el cálculo de una red neuronal y permite entrenarla.
+- **[Computation graph (grafo de cómputo)](../evolucion/uso-de-ia-para-desarrolladores.md#grafos)** — Grafo dirigido de operaciones y variables que representa el cálculo de una red neuronal y permite entrenarla.
 - **Context engineering (ingeniería de contexto)** † — Disciplina de decidir qué información entra en el contexto del modelo y cuándo, para que tenga lo necesario sin saturarlo.
 - **Context window (ventana de contexto)** — Cantidad máxima de texto, medida en tokens, que un modelo puede considerar a la vez: instrucciones, conversación y resultados de herramientas.
 
@@ -51,15 +51,15 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 ## G
 
-- **Graph (grafo)** — Estructura de nodos y aristas. En IA tiene tres usos distintos: grafo de conocimiento, de agentes y de cómputo.
+- **[Graph (grafo)](../evolucion/uso-de-ia-para-desarrolladores.md#grafos)** — Estructura de nodos y aristas. En IA tiene tres usos distintos: grafo de conocimiento, de agentes y de cómputo.
 - **Grounding (anclaje)** † — Apoyar las respuestas de un modelo en información verificable, como documentos o datos aportados, para reducir las alucinaciones.
 - **Guardrails (barreras de seguridad)** † — Controles que limitan lo que un modelo o agente puede decir o hacer, antes, durante o después de generar la respuesta.
 
 ## H
 
 - **Hallucination (alucinación)** — Texto que un modelo genera con apariencia fiable pero factualmente incorrecto o incoherente con el contexto dado.
-- **Harness** — Conjunto de instrucciones, herramientas, permisos y entorno de ejecución que rodea a un modelo y lo convierte en un agente capaz de actuar.
-- **Hook** — Automatismo que el harness ejecuta en un punto concreto del ciclo de trabajo, por ejemplo antes o después de usar una herramienta.
+- **[Harness](../componentes/harness/README.md)** — Conjunto de instrucciones, herramientas, permisos y entorno de ejecución que rodea a un modelo y lo convierte en un agente capaz de actuar.
+- **[Hook](../componentes/hooks/README.md)** — Automatismo que el harness ejecuta en un punto concreto del ciclo de trabajo, por ejemplo antes o después de usar una herramienta.
 
 ## I
 
@@ -71,7 +71,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 ## K
 
-- **Knowledge graph (grafo de conocimiento)** — Conocimiento representado como grafo de entidades (nodos) y relaciones entre ellas (aristas).
+- **[Knowledge graph (grafo de conocimiento)](../evolucion/uso-de-ia-para-desarrolladores.md#grafos)** — Conocimiento representado como grafo de entidades (nodos) y relaciones entre ellas (aristas).
 
 ## L
 
@@ -82,7 +82,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 - **Machine learning (aprendizaje automático)** — Rama de la IA en la que un sistema mejora en una tarea a partir de datos, en lugar de seguir reglas escritas a mano.
 - **Model (modelo)** — Programa entrenado con datos que, dada una entrada, produce una salida; aquí, normalmente un modelo de lenguaje como Claude.
-- **Model Context Protocol, MCP (protocolo de contexto de modelo)** † — Protocolo abierto que estandariza cómo se conectan a un modelo herramientas y fuentes de datos externas mediante servidores.
+- **[Model Context Protocol, MCP (protocolo de contexto de modelo)](../componentes/mcp/README.md)** † — Protocolo abierto que estandariza cómo se conectan a un modelo herramientas y fuentes de datos externas mediante servidores.
 
 ## N
 
@@ -91,7 +91,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 ## P
 
-- **Permission (permiso)** — Regla que decide qué acciones puede hacer un agente sin preguntar, cuáles requieren confirmación y cuáles están prohibidas.
+- **[Permission (permiso)](../componentes/permisos/README.md)** — Regla que decide qué acciones puede hacer un agente sin preguntar, cuáles requieren confirmación y cuáles están prohibidas.
 - **Plugin** — Paquete que agrupa piezas reutilizables (como skills, subagentes, hooks o comandos) para instalarlas juntas en un harness.
 - **Pretraining (preentrenamiento)** — Fase inicial en la que un modelo aprende patrones del lenguaje a partir de enormes cantidades de texto, antes de cualquier ajuste posterior.
 - **Prompt** — Texto de entrada con el que se pide algo a un modelo: instrucciones, contexto, ejemplos y la pregunta o tarea.
@@ -106,11 +106,11 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 ## S
 
 - **Session (sesión)** — Conversación continua de trabajo con un agente, con su propio contexto, que empieza al iniciarlo y termina al cerrarlo o reiniciarlo.
-- **Skill** — Directorio con un SKILL.md que contiene instrucciones o un flujo de trabajo que Claude carga cuando la tarea lo requiere.
-- **Slash command (comando con barra)** † — Atajo que la persona invoca escribiendo una barra y un nombre (/nombre) para lanzar un prompt o un flujo predefinido.
+- **[Skill](../componentes/skills/README.md)** — Directorio con un SKILL.md que contiene instrucciones o un flujo de trabajo que Claude carga cuando la tarea lo requiere.
+- **[Slash command (comando con barra)](../componentes/comandos/README.md)** † — Atajo que la persona invoca escribiendo una barra y un nombre (/nombre) para lanzar un prompt o un flujo predefinido.
 - **Spec-driven development, SDD (desarrollo guiado por especificaciones)** † — Trabajar escribiendo primero una especificación (qué y por qué) que guía el plan y la implementación y contra la que se valida.
 - **Specification, spec (especificación)** — Documento que describe qué debe hacer un cambio o sistema y por qué, con requisitos y criterios de aceptación verificables, sin decir cómo implementarlo.
-- **Subagent (subagente)** — Asistente especializado con su propia ventana de contexto, instrucciones, herramientas y permisos, que devuelve un resumen al agente principal.
+- **[Subagent (subagente)](../componentes/subagentes/README.md)** — Asistente especializado con su propia ventana de contexto, instrucciones, herramientas y permisos, que devuelve un resumen al agente principal.
 - **System prompt (prompt de sistema)** — Instrucciones iniciales que fijan el comportamiento, el rol y las reglas del modelo antes de que empiece la conversación.
 
 ## T
