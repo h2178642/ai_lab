@@ -88,6 +88,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 
 - **Neural network (red neuronal)** — Modelo de capas de unidades simples conectadas, cuyos pesos se ajustan con datos para aproximar una función.
 - **Neural processing unit, NPU (unidad de procesamiento neuronal)** — Chip especializado en ejecutar con eficiencia los cálculos de redes neuronales, habitual en portátiles y móviles; su capacidad se suele medir en TOPS.
+- **Non-determinism (no determinismo)** † — Propiedad de un sistema que, con la misma entrada, puede producir salidas distintas; en un modelo de lenguaje viene del muestreo y se regula con parámetros como la temperatura.
 
 ## P
 
