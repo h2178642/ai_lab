@@ -21,4 +21,7 @@ Fuentes Mermaid reutilizables, un fichero por diagrama. Si un diagrama se usa en
 
 | Diagrama | Qué muestra |
 |---|---|
-| _Aún no hay diagramas._ | |
+| [Bucle del agente](bucle-del-agente.md) | Ciclo que repite un agente (reunir contexto, actuar y verificar) hasta completar la tarea. |
+| [Acumulación del contexto](acumulacion-del-contexto.md) | Cómo crece el contexto en una conversación: cada petición reenvía el historial completo. |
+| [Modelo, harness y agente](modelo-harness-agente.md) | Un agente es un modelo rodeado de un harness que le deja actuar sobre un entorno. |
+| [Delegación a un subagente](delegacion-a-subagente.md) | El agente principal delega una tarea y recibe solo un resumen. |

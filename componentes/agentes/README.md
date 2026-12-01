@@ -26,3 +26,4 @@ _Aún no hay documentos por tema._
 Ver [ejemplos/](ejemplos/).
 
 ## Relacionado
+- [Diagrama: bucle del agente](../../diagramas/bucle-del-agente.md) — el ciclo que repite un agente hasta terminar la tarea.

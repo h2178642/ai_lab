@@ -28,3 +28,4 @@ Ver [ejemplos/](ejemplos/).
 ## Relacionado
 
 - [Contexto y ventana de contexto](../../fundamentos/contexto.md) — aislar el contexto de una tarea en una ventana propia.
+- [Diagrama: delegación a un subagente](../../diagramas/delegacion-a-subagente.md) — cómo se delega una tarea y qué vuelve al agente principal.

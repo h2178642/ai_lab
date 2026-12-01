@@ -29,3 +29,4 @@ Ver [ejemplos/](ejemplos/).
 
 - [Qué es un modelo de IA](../../fundamentos/modelo-de-ia.md) — el modelo que el harness rodea para convertirlo en agente.
 - [Contexto y ventana de contexto](../../fundamentos/contexto.md) — qué entra en el contexto del modelo y cómo se gestiona.
+- [Diagrama: modelo, harness y agente](../../diagramas/modelo-harness-agente.md) — dónde encaja el harness entre el modelo y el entorno.
