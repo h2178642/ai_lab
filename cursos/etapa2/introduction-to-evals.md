@@ -58,6 +58,7 @@ Los títulos y enlaces salen del índice del curso. Solo se abrió la primera le
 
 - [Ruta de aprendizaje](../ruta-de-aprendizaje.md) — en qué etapa y para qué perfil está recomendado.
 - [Cursos](../README.md) — índice y estado de todos los cursos.
+- [Prompting](../../fundamentos/prompting.md) — por qué se necesitan criterios y casos de prueba antes de pulir un prompt.
 
 <!-- retroenlaces:inicio -->
 <!-- retroenlaces:fin -->

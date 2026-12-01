@@ -126,6 +126,7 @@ En general, **no se debe asumir que el modelo sabe cuánto contexto le queda.**
 
 - [Tokens y tokenización](tokens.md) — la unidad en la que se mide la ventana y lo que cuesta.
 - [Qué es un modelo de IA](modelo-de-ia.md) — el modelo cuya memoria de trabajo es el contexto.
+- [Prompting](prompting.md) — cómo formular el prompt, la parte del contexto que escribe la persona.
 - [Diagrama: delegación a un subagente](../diagramas/delegacion-a-subagente.md) — cómo se aísla el contexto de una tarea.
 - [Glosario](../glosario/README.md#c) — definiciones breves de *Context*, *Context window*, *Context engineering* y *Compaction*.
 - [Memoria](../componentes/memoria/README.md) — instrucciones y contexto persistentes entre sesiones, que se apoyan en estas técnicas.

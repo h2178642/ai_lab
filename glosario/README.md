@@ -97,9 +97,9 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **[Permission (permiso)](../componentes/permisos/README.md)** — Regla que decide qué acciones puede hacer un agente sin preguntar, cuáles requieren confirmación y cuáles están prohibidas.
 - **Plugin** — Paquete que agrupa piezas reutilizables (como skills, subagentes, hooks o comandos) para instalarlas juntas en un harness.
 - **Pretraining (preentrenamiento)** — Fase inicial en la que un modelo aprende patrones del lenguaje a partir de enormes cantidades de texto, antes de cualquier ajuste posterior.
-- **Prompt** — Texto de entrada con el que se pide algo a un modelo: instrucciones, contexto, ejemplos y la pregunta o tarea.
+- **[Prompt](../fundamentos/prompting.md)** — Texto de entrada con el que se pide algo a un modelo: instrucciones, contexto, ejemplos y la pregunta o tarea.
 - **Prompt caching (caché de prompts)** — Reutilizar el procesamiento de la parte repetida de un prompt entre llamadas para reducir latencia y coste.
-- **Prompt engineering (ingeniería de prompts)** — Disciplina de redactar y refinar las instrucciones, el contexto y los ejemplos de un prompt para que el modelo dé respuestas más fiables y útiles.
+- **[Prompt engineering (ingeniería de prompts)](../fundamentos/prompting.md)** — Disciplina de redactar y refinar las instrucciones, el contexto y los ejemplos de un prompt para que el modelo dé respuestas más fiables y útiles.
 - **Prompt injection (inyección de prompts)** — Ataque en el que un texto malicioso, en la entrada o en datos externos, intenta que el modelo ignore sus instrucciones y haga otra cosa.
 
 ## R
@@ -116,7 +116,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Spec-driven development, SDD (desarrollo guiado por especificaciones)** † — Trabajar escribiendo primero una especificación (qué y por qué) que guía el plan y la implementación y contra la que se valida.
 - **Specification, spec (especificación)** — Documento que describe qué debe hacer un cambio o sistema y por qué, con requisitos y criterios de aceptación verificables, sin decir cómo implementarlo.
 - **[Subagent (subagente)](../componentes/subagentes/README.md)** — Asistente especializado con su propia ventana de contexto, instrucciones, herramientas y permisos, que devuelve un resumen al agente principal.
-- **System prompt (prompt de sistema)** — Instrucciones iniciales que fijan el comportamiento, el rol y las reglas del modelo antes de que empiece la conversación.
+- **[System prompt (prompt de sistema)](../fundamentos/prompting.md)** — Instrucciones iniciales que fijan el comportamiento, el rol y las reglas del modelo antes de que empiece la conversación.
 
 ## T
 
