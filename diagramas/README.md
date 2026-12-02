@@ -25,3 +25,4 @@ Fuentes Mermaid reutilizables, un fichero por diagrama. Si un diagrama se usa en
 | [Acumulación del contexto](acumulacion-del-contexto.md) | Cómo crece el contexto en una conversación: cada petición reenvía el historial completo. |
 | [Modelo, harness y agente](modelo-harness-agente.md) | Un agente es un modelo rodeado de un harness que le deja actuar sobre un entorno. |
 | [Delegación a un subagente](delegacion-a-subagente.md) | El agente principal delega una tarea y recibe solo un resumen. |
+| [Flujo agéntico de tareas](flujo-agentico-de-tareas.md) | Una tarea recorre explorar, analizar, planificar, implementar y revisar bajo un orquestador, con dos pausas para una persona. |
