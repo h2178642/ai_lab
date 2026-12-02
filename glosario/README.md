@@ -13,7 +13,7 @@ Documento único. Cada término tiene una definición de máximo dos líneas, co
 
 Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un nombre propio o es idéntico. Orden: alfabético por el nombre inglés, agrupado por letra inicial. † = traducción propuesta por este lab, no de uso establecido.
 
-**Ir a:** [A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v)
+**Ir a:** [A](#a) · [B](#b) · [C](#c) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v)
 
 ## A
 
@@ -62,6 +62,7 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **[Hallucination (alucinación)](../fundamentos/limites-y-alucinaciones.md)** — Texto que un modelo genera con apariencia fiable pero factualmente incorrecto o incoherente con el contexto dado.
 - **[Harness](../componentes/harness/README.md)** — Conjunto de instrucciones, herramientas, permisos y entorno de ejecución que rodea a un modelo y lo convierte en un agente capaz de actuar.
 - **[Hook](../componentes/hooks/README.md)** — Automatismo que el harness ejecuta en un punto concreto del ciclo de trabajo, por ejemplo antes o después de usar una herramienta.
+- **[Human in the loop (humano en el bucle)](../herramientas/agent-sdk/flujo-de-tareas-automatizado.md#dónde-interviene-una-persona)** † — Persona que revisa, corrige o aprueba en puntos concretos de un proceso automatizado antes de que continúe.
 
 ## I
 
@@ -91,6 +92,10 @@ Nombre: inglés primero y español entre paréntesis; sin paréntesis si es un n
 - **Neural network (red neuronal)** — Modelo de capas de unidades simples conectadas, cuyos pesos se ajustan con datos para aproximar una función.
 - **Neural processing unit, NPU (unidad de procesamiento neuronal)** — Chip especializado en ejecutar con eficiencia los cálculos de redes neuronales, habitual en portátiles y móviles; su capacidad se suele medir en TOPS.
 - **Non-determinism (no determinismo)** † — Propiedad de un sistema que, con la misma entrada, puede producir salidas distintas; en un modelo de lenguaje viene del muestreo y se regula con parámetros como la temperatura.
+
+## O
+
+- **[Orchestrator (orquestador)](../herramientas/agent-sdk/flujo-de-tareas-automatizado.md#qué-es)** † — Código o agente que reparte el trabajo entre otros agentes y decide cuándo seguir, reintentar, pausar o parar.
 
 ## P
 
