@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Estado de las tareas en curso: se genera al ejecutar el orquestador
+trabajo/

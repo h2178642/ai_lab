@@ -1,0 +1,21 @@
+{
+  "name": "orquestador-de-tareas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ejemplo del lab: orquestador de tareas con el Agent SDK",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "procesar": "tsx src/index.ts procesar",
+    "estado": "tsx src/index.ts estado",
+    "aprobar": "tsx src/index.ts aprobar"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.334"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.6.0"
+  }
+}

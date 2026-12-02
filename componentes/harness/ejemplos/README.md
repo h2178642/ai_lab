@@ -31,3 +31,7 @@ Copia su contenido a **otro** proyecto o a `~/.claude/`, renombrando `dot-claude
 3. Lee los scripts de hooks completos: ejecutan código.
 4. Anota en su README la ruta de origen y la fecha. La copia es una foto: no se edita para corregir el original.
 5. Nunca copies `settings.local.json` ni ficheros de credenciales.
+
+## Relacionado
+
+- [Ejemplos del Agent SDK](../../../herramientas/agent-sdk/ejemplos/README.md) — un ejemplo propio con la misma convención de `dot-claude/`, para usar agentes desde código.
